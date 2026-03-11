@@ -29,6 +29,61 @@ a {
     text-decoration: none;
 }
 
+
+.sec1-wrap {
+    height: 400px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec1-wrap h1 {
+    font-family: "Inter", sans-serif;
+    font-size: 40px;
+    color: #3576C6;
+    
+}
+
+
+
+.sec2-wrap {
+    margin: 60px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.card {
+    width: 700px;
+    padding: 25px;
+    border: 2px solid #3576C6;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #0B0E66;
+}
+
+
+.card {
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    color: #333;
+}
+
+.photo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
 /*---------------------------- header------------------------------ */
 .header-wrap {
     height: 150px;
